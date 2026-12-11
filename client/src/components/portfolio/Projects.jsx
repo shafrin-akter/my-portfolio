@@ -7,7 +7,7 @@ const projects = [
     description:
       "Transformed a Figma design into a fully responsive, single-product Shopify storefront for a premium skincare brand. Focused on pixel-perfect design implementation, custom Liquid development, engaging product presentation, and a seamless shopping experience across all devices.",
     tech: ["Shopify", "Liquid", "JavaScript", "CSS", "Figma"],
-    image: "./src/assets/eilor.png",
+    image: "../../assets/eilor.png",
     liveUrl: "https://eliorbeauty.com/",
     caseStudy: true,
   },
