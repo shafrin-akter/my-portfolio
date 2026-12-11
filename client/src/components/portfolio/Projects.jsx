@@ -23,7 +23,7 @@ const projects = [
     caseStudy: true,
   },
   {
-    title: "Artisan Jewelry E-Commerce",
+    title: "Jewelry E-Commerce",
     category: "Shopify Theme",
     description:
       "Custom Shopify theme for a handcrafted jewelry brand with 360° product views, size guides, and a gift registry feature.",
