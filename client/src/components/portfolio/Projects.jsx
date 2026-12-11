@@ -2,13 +2,13 @@ import { motion } from "framer-motion";
 
 const projects = [
   {
-    title: "Premium Fashion Shopify Store",
-    category: "Shopify Theme",
+    title: "Figma to Shopify – Skincare Store",
+    category: "Figma to Shopify",
     description:
-      "A fully custom Shopify theme for a luxury fashion brand with dynamic filtering, mega menu, quick-view modals, and optimized checkout flow that increased conversions by 35%.",
-    tech: ["Shopify", "Liquid", "JavaScript", "CSS"],
-    image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=450&fit=crop",
-    liveUrl: "#",
+      "Transformed a Figma design into a fully responsive, single-product Shopify storefront for a premium skincare brand. Focused on pixel-perfect design implementation, custom Liquid development, engaging product presentation, and a seamless shopping experience across all devices.",
+    tech: ["Shopify", "Liquid", "JavaScript", "CSS", "Figma"],
+    image: "./src/assets/eilor.png",
+    liveUrl: "https://eliorbeauty.com/",
     caseStudy: true,
   },
   {
@@ -17,7 +17,8 @@ const projects = [
     description:
       "High-converting Shopify store built with GemPages featuring custom product bundles, subscription options, and a loyalty rewards landing page.",
     tech: ["Shopify", "GemPages", "Liquid", "JavaScript"],
-    image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=450&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=450&fit=crop",
     liveUrl: "#",
     caseStudy: true,
   },
@@ -27,7 +28,8 @@ const projects = [
     description:
       "Custom Shopify theme for a handcrafted jewelry brand with 360° product views, size guides, and a gift registry feature.",
     tech: ["Shopify", "Liquid", "Tailwind CSS", "Alpine.js"],
-    image: "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=800&h=450&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=800&h=450&fit=crop",
     liveUrl: "#",
     caseStudy: false,
   },
@@ -37,7 +39,8 @@ const projects = [
     description:
       "Replo-powered landing pages and product showcase for a fitness equipment brand, featuring comparison tables and video testimonials.",
     tech: ["Shopify", "Replo", "JavaScript", "CSS"],
-    image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=450&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=450&fit=crop",
     liveUrl: "#",
     caseStudy: false,
   },
@@ -47,7 +50,8 @@ const projects = [
     description:
       "Multi-vendor Shopify store for artisan food products with advanced filtering, recipe integration, and subscription box functionality.",
     tech: ["Shopify", "Liquid", "React", "Node.js"],
-    image: "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&h=450&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&h=450&fit=crop",
     liveUrl: "#",
     caseStudy: true,
   },
@@ -57,7 +61,8 @@ const projects = [
     description:
       "A modern, responsive landing page for a SaaS product featuring smooth scroll animations, pricing tables, and lead capture form.",
     tech: ["React", "Tailwind CSS", "Framer Motion"],
-    image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=450&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=450&fit=crop",
     liveUrl: "#",
     caseStudy: false,
   },
@@ -93,8 +98,8 @@ export default function Projects() {
             Featured Projects
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-base text-slate-400 sm:text-lg">
-            Real Shopify stores and web projects I&apos;ve built — each crafted for
-            performance, conversions, and exceptional user experience.
+            Real Shopify stores and web projects I&apos;ve built — each crafted
+            for performance, conversions, and exceptional user experience.
           </p>
         </motion.div>
 
@@ -129,18 +134,42 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="inline-flex items-center gap-1.5 rounded-full bg-white px-4 py-2 text-xs font-semibold text-dark-950 transition-transform hover:scale-105"
                   >
-                    <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                      <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+                    <svg
+                      className="h-3.5 w-3.5"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                      strokeWidth={2}
+                    >
+                      <path
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25"
+                      />
                     </svg>
                     Live Demo
                   </a>
                   {project.caseStudy && (
                     <button
-                      onClick={() => document.querySelector('#case-studies')?.scrollIntoView({ behavior: 'smooth' })}
+                      onClick={() =>
+                        document
+                          .querySelector("#case-studies")
+                          ?.scrollIntoView({ behavior: "smooth" })
+                      }
                       className="inline-flex items-center gap-1.5 rounded-full border border-white/30 bg-white/10 px-4 py-2 text-xs font-semibold text-white backdrop-blur-sm transition-transform hover:scale-105 hover:bg-white/20"
                     >
-                      <svg className="h-3.5 w-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                        <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+                      <svg
+                        className="h-3.5 w-3.5"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth={2}
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z"
+                        />
                       </svg>
                       Case Study
                     </button>

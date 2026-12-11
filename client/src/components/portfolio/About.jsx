@@ -3,7 +3,10 @@ import profilePhoto from "../../assets/WhatsApp Image 2026-02-28 at 12.55.32 AM.
 
 export default function About() {
   return (
-    <section id="about" className="relative py-20 sm:py-28 lg:py-36 overflow-hidden">
+    <section
+      id="about"
+      className="relative py-20 sm:py-28 lg:py-36 overflow-hidden"
+    >
       <div className="gradient-orb -right-40 top-20 h-80 w-80 bg-purple-600 opacity-10" />
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
@@ -52,8 +55,12 @@ export default function About() {
                 transition={{ delay: 0.5, duration: 0.5 }}
                 className="absolute -right-2 bottom-8 rounded-2xl border border-white/10 bg-dark-950/90 px-4 py-3 backdrop-blur-xl sm:-right-6"
               >
-                <div className="font-display text-2xl font-bold gradient-text">2+</div>
-                <div className="text-[11px] font-medium text-slate-400">Years Exp.</div>
+                <div className="font-display text-2xl font-bold gradient-text">
+                  2+
+                </div>
+                <div className="text-[11px] font-medium text-slate-400">
+                  Years Exp.
+                </div>
               </motion.div>
 
               {/* Shopify Expert badge */}
@@ -65,10 +72,16 @@ export default function About() {
                 className="absolute -left-2 -top-3 rounded-full border border-green-500/20 bg-dark-950/90 px-4 py-2.5 backdrop-blur-xl sm:-left-6"
               >
                 <div className="flex items-center gap-2">
-                  <svg viewBox="0 0 24 24" className="h-5 w-5 text-green-400" fill="currentColor">
-                    <path d="M15.34 3.27c-.07-.04-.15-.03-.22.01-.06.04-1.02 1.6-1.1 1.72-.12-.45-.55-1.27-1.13-1.64-.18-.11-.45-.06-.54.14-.06.13-.47 1.4-.63 2.09-.24 1.04-.18 1.91.18 2.59l-.03.02-3.6 11.03c-.03.1.02.21.13.24l2.2.64c.11.03.22-.03.24-.14l1.78-6.47c.16.08.41.16.73.16.95 0 1.86-.61 2.57-1.72.76-1.19 1.18-2.82 1.18-4.59 0-1.61-.36-2.88-.97-3.68-.06-.07-.14-.12-.22-.15-.22-.07-.4.08-.57.24-.28.27-.59.87-.59.87s.19-.95.19-1.57c0-.27-.11-.48-.31-.58l-.07-.03-.02-.01-.05-.02-.16-.07s.02-.05.01-.07z"/>
+                  <svg
+                    viewBox="0 0 24 24"
+                    className="h-5 w-5 text-green-400"
+                    fill="currentColor"
+                  >
+                    <path d="M15.34 3.27c-.07-.04-.15-.03-.22.01-.06.04-1.02 1.6-1.1 1.72-.12-.45-.55-1.27-1.13-1.64-.18-.11-.45-.06-.54.14-.06.13-.47 1.4-.63 2.09-.24 1.04-.18 1.91.18 2.59l-.03.02-3.6 11.03c-.03.1.02.21.13.24l2.2.64c.11.03.22-.03.24-.14l1.78-6.47c.16.08.41.16.73.16.95 0 1.86-.61 2.57-1.72.76-1.19 1.18-2.82 1.18-4.59 0-1.61-.36-2.88-.97-3.68-.06-.07-.14-.12-.22-.15-.22-.07-.4.08-.57.24-.28.27-.59.87-.59.87s.19-.95.19-1.57c0-.27-.11-.48-.31-.58l-.07-.03-.02-.01-.05-.02-.16-.07s.02-.05.01-.07z" />
                   </svg>
-                  <span className="text-xs font-semibold text-green-400">Shopify Expert</span>
+                  <span className="text-xs font-semibold text-green-400">
+                    Shopify Expert
+                  </span>
                 </div>
               </motion.div>
             </div>
@@ -91,22 +104,33 @@ export default function About() {
 
             <div className="mt-6 space-y-4">
               <p className="text-base leading-relaxed text-slate-400 sm:text-lg">
-                With <span className="font-semibold text-white/80">2+ years</span> of hands-on experience and{" "}
-                <span className="font-semibold text-white/80">20+ completed projects</span>, I
-                specialize in Shopify store setup, custom theme development, and Liquid
-                coding — building fast, user-friendly stores designed to convert
-                visitors into paying customers.
+                A dedicated{" "}
+                <span className="font-semibold text-white/80">
+                  Shopify Developer with 3+ years of hands-on experience
+                </span>
+                , specializing in Shopify theme development, custom Liquid
+                solutions, and eCommerce customization. I build high-quality
+                storefronts with seamless functionality, modern design, and
+                responsive user experiences that help businesses grow.
               </p>
               <p className="text-base leading-relaxed text-slate-400 sm:text-lg">
-                From custom section creation and responsive design to app integration
-                and performance optimization — I deliver scalable eCommerce solutions
-                tailored to each brand&apos;s unique goals.
+                From developing custom sections and conversion-focused landing
+                pages to integrating essential apps, optimizing performance, and
+                resolving complex theme issues — I turn ideas into polished,
+                scalable Shopify experiences tailored to each brand's goals.
               </p>
             </div>
 
             {/* What I do - horizontal chips */}
             <div className="mt-6 flex flex-wrap gap-2">
-              {['Store Setup', 'Custom Themes', 'Liquid Coding', 'Speed Optimization', 'App Integration', 'Responsive Design'].map((item) => (
+              {[
+                "Store Setup",
+                "Custom Themes",
+                "Liquid Coding",
+                "Speed Optimization",
+                "App Integration",
+                "Responsive Design",
+              ].map((item) => (
                 <span
                   key={item}
                   className="rounded-lg border border-purple-500/15 bg-purple-500/5 px-3 py-1.5 text-xs font-medium text-purple-300/90"
@@ -119,18 +143,32 @@ export default function About() {
             {/* CTA */}
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <a
-                href="https://drive.google.com/uc?export=download&id=1B_bw6psFd3lDGWU7CFAhtjuu3UOZFlHJ"
+                href="https://drive.google.com/file/d/1dXNXZit3FcmxzcMIGjnS1dZqpbTI36aE/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="btn-shine inline-flex items-center justify-center gap-2.5 rounded-full bg-gradient-to-r from-purple-600 to-purple-500 px-7 py-3.5 text-sm font-semibold text-white transition-all hover:shadow-lg hover:shadow-purple-500/20 hover:scale-105 active:scale-95"
               >
                 Download CV
-                <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                  <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                <svg
+                  className="h-4 w-4"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  strokeWidth={2}
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+                  />
                 </svg>
               </a>
               <button
-                onClick={() => document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() =>
+                  document
+                    .querySelector("#contact")
+                    ?.scrollIntoView({ behavior: "smooth" })
+                }
                 className="inline-flex items-center justify-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-7 py-3.5 text-sm font-semibold text-white/90 transition-all hover:bg-white/[0.07] hover:border-white/15 hover:scale-105 active:scale-95"
               >
                 Discuss a Project
@@ -154,19 +192,19 @@ export default function About() {
           <div className="grid gap-4 sm:grid-cols-3">
             {[
               {
-                emoji: '⚡',
-                title: 'Slow Store?',
-                desc: 'I audit performance and optimize load times for better conversions.',
+                emoji: "⚡",
+                title: "Slow Store?",
+                desc: "I audit performance and optimize load times for better conversions.",
               },
               {
-                emoji: '📈',
-                title: 'Low Sales?',
-                desc: 'I redesign product pages and checkout flows based on UX best practices.',
+                emoji: "📈",
+                title: "Low Sales?",
+                desc: "I redesign product pages and checkout flows based on UX best practices.",
               },
               {
-                emoji: '🛠️',
-                title: 'Need Custom Features?',
-                desc: 'I build tailored Liquid sections and app integrations from scratch.',
+                emoji: "🛠️",
+                title: "Need Custom Features?",
+                desc: "I build tailored Liquid sections and app integrations from scratch.",
               },
             ].map((item, i) => (
               <motion.div
@@ -178,8 +216,12 @@ export default function About() {
                 className="rounded-2xl border border-white/5 bg-white/2 p-6 transition-all duration-300 hover:border-purple-500/20 hover:bg-white/4"
               >
                 <span className="text-2xl">{item.emoji}</span>
-                <h4 className="mt-3 text-sm font-bold text-white">{item.title}</h4>
-                <p className="mt-2 text-sm leading-relaxed text-slate-400">{item.desc}</p>
+                <h4 className="mt-3 text-sm font-bold text-white">
+                  {item.title}
+                </h4>
+                <p className="mt-2 text-sm leading-relaxed text-slate-400">
+                  {item.desc}
+                </p>
               </motion.div>
             ))}
           </div>

@@ -1,8 +1,8 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 export default function Hero() {
   const scrollTo = (id) => {
-    document.querySelector(id)?.scrollIntoView({ behavior: 'smooth' });
+    document.querySelector(id)?.scrollIntoView({ behavior: "smooth" });
   };
 
   return (
@@ -57,9 +57,10 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.3 }}
           className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-slate-400 sm:mt-8 sm:text-lg lg:text-xl"
         >
-          Shopify Front-End Developer with 2+ years of experience turning
-          e-commerce ideas into high-converting, pixel-perfect online stores —
-          built with clean code, fast performance, and real business results.
+          Shopify Developer with 3+ years of experience crafting
+          high-performance, visually stunning, and conversion-focused eCommerce
+          experiences — combining custom Liquid development, seamless
+          functionality, and thoughtful design to help brands grow online.
         </motion.p>
 
         {/* CTA Buttons */}
@@ -70,7 +71,7 @@ export default function Hero() {
           className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row sm:mt-12"
         >
           <button
-            onClick={() => scrollTo('#projects')}
+            onClick={() => scrollTo("#projects")}
             className="btn-shine group relative inline-flex items-center gap-2.5 rounded-full bg-gradient-to-r from-purple-600 to-purple-500 px-7 py-3.5 text-base font-semibold text-white transition-all sm:px-8 sm:py-4 hover:shadow-xl hover:shadow-purple-500/20 hover:scale-105 active:scale-95"
           >
             View My Projects
@@ -81,11 +82,15 @@ export default function Hero() {
               stroke="currentColor"
               strokeWidth={2.5}
             >
-              <path strokeLinecap="round" strokeLinejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M17 8l4 4m0 0l-4 4m4-4H3"
+              />
             </svg>
           </button>
           <button
-            onClick={() => scrollTo('#contact')}
+            onClick={() => scrollTo("#contact")}
             className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.03] px-7 py-3.5 text-base font-semibold text-white/90 transition-all sm:px-8 sm:py-4 hover:bg-white/[0.07] hover:border-white/15 hover:scale-105 active:scale-95"
           >
             Let&apos;s Talk
@@ -100,10 +105,10 @@ export default function Hero() {
           className="mx-auto mt-16 grid max-w-3xl grid-cols-2 gap-3 sm:mt-24 sm:grid-cols-4 sm:gap-6"
         >
           {[
-            { number: '20+', label: 'Shopify Projects' },
-            { number: '15+', label: 'Happy Clients' },
-            { number: '2+', label: 'Years Experience' },
-            { number: '100%', label: 'Satisfaction Rate' },
+            { number: "20+", label: "Shopify Projects" },
+            { number: "15+", label: "Happy Clients" },
+            { number: "2+", label: "Years Experience" },
+            { number: "100%", label: "Satisfaction Rate" },
           ].map((stat) => (
             <div
               key={stat.label}

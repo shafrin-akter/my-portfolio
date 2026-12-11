@@ -1,63 +1,69 @@
-import { motion } from 'framer-motion';
+import { motion } from "framer-motion";
 
 const caseStudies = [
   {
-    title: 'Premium Fashion Shopify Store',
-    category: 'Custom Theme Development',
-    image: 'https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=800&h=400&fit=crop',
+    title: "ELIOR – Premium Skincare Store",
+    category: "Figma to Shopify",
+    image: "./src/assets/eilor.png",
     problem:
-      'A luxury fashion brand was losing 60% of mobile visitors due to a slow, outdated Shopify theme with poor navigation and no quick-view functionality.',
+      "The brand needed to transform its Figma design into a polished, fully functional Shopify storefront that effectively showcases its hero skincare product while delivering a seamless shopping experience across all devices.",
     solution:
-      'Built a fully custom Shopify theme with OS 2.0, featuring a mega menu, AJAX cart, quick-view modals, size guides, and lazy-loaded images for blazing-fast performance.',
+      "Converted the Figma design into a responsive, single-product Shopify store with pixel-perfect layouts, custom Liquid development, engaging product sections, carefully structured content, and intuitive navigation. Focused on maintaining design consistency while ensuring smooth functionality across desktop and mobile devices.",
     results: [
-      { metric: '35%', label: 'Increase in Conversions' },
-      { metric: '2.1s', label: 'Page Load Speed' },
-      { metric: '50%', label: 'Lower Bounce Rate' },
+      { metric: "1", label: "Dedicated Product Experience" },
+      { metric: "100%", label: "Responsive Design Focus" },
+      { metric: "Figma", label: "To Shopify Conversion" },
     ],
-    tech: ['Shopify', 'Liquid', 'JavaScript', 'CSS'],
+    tech: ["Shopify", "Liquid", "JavaScript", "CSS", "Figma"],
+  },
+
+  {
+    title: "Health & Wellness Store",
+    category: "Page Builder Customization",
+    image:
+      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=400&fit=crop",
+    problem:
+      "An e-commerce brand needed high-converting landing pages for seasonal campaigns but their team lacked the technical skills to build custom layouts.",
+    solution:
+      "Designed and built 12+ custom GemPages templates with product bundles, countdown timers, trust badges, and A/B testing capability for ongoing optimization.",
+    results: [
+      { metric: "2x", label: "Conversion Rate" },
+      { metric: "45%", label: "Higher AOV" },
+      { metric: "12+", label: "Landing Pages Built" },
+    ],
+    tech: ["Shopify", "GemPages", "Liquid", "JavaScript"],
   },
   {
-    title: 'Health & Wellness Store',
-    category: 'Page Builder Customization',
-    image: 'https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=400&fit=crop',
+    title: "Gourmet Food Marketplace",
+    category: "Full Store Build",
+    image:
+      "https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&h=400&fit=crop",
     problem:
-      'An e-commerce brand needed high-converting landing pages for seasonal campaigns but their team lacked the technical skills to build custom layouts.',
+      "A gourmet food company wanted to launch a Shopify store with subscription boxes, recipe integration, and advanced product filtering — features not available out-of-the-box.",
     solution:
-      'Designed and built 12+ custom GemPages templates with product bundles, countdown timers, trust badges, and A/B testing capability for ongoing optimization.',
+      "Built a custom theme with subscription management, dynamic recipe pages linked to products, multi-filter collection pages, and automated email flows for re-orders.",
     results: [
-      { metric: '2x', label: 'Conversion Rate' },
-      { metric: '45%', label: 'Higher AOV' },
-      { metric: '12+', label: 'Landing Pages Built' },
+      { metric: "500+", label: "Subscribers in Month 1" },
+      { metric: "28%", label: "Repeat Purchase Rate" },
+      { metric: "4.9", label: "Customer Rating" },
     ],
-    tech: ['Shopify', 'GemPages', 'Liquid', 'JavaScript'],
-  },
-  {
-    title: 'Gourmet Food Marketplace',
-    category: 'Full Store Build',
-    image: 'https://images.unsplash.com/photo-1556742111-a301076d9d18?w=800&h=400&fit=crop',
-    problem:
-      'A gourmet food company wanted to launch a Shopify store with subscription boxes, recipe integration, and advanced product filtering — features not available out-of-the-box.',
-    solution:
-      'Built a custom theme with subscription management, dynamic recipe pages linked to products, multi-filter collection pages, and automated email flows for re-orders.',
-    results: [
-      { metric: '500+', label: 'Subscribers in Month 1' },
-      { metric: '28%', label: 'Repeat Purchase Rate' },
-      { metric: '4.9', label: 'Customer Rating' },
-    ],
-    tech: ['Shopify', 'Liquid', 'React', 'Node.js'],
+    tech: ["Shopify", "Liquid", "React", "Node.js"],
   },
 ];
 
 export default function CaseStudies() {
   return (
-    <section id="case-studies" className="relative bg-dark-900/30 py-20 sm:py-28 lg:py-36">
+    <section
+      id="case-studies"
+      className="relative bg-dark-900/30 py-20 sm:py-28 lg:py-36"
+    >
       <div className="gradient-orb -right-32 bottom-1/4 h-72 w-72 bg-purple-600 opacity-8" />
 
       <div className="relative z-10 mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: '-100px' }}
+          viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6 }}
           className="mb-16 text-center"
         >
@@ -68,8 +74,8 @@ export default function CaseStudies() {
             Real Results, Real Impact
           </h2>
           <p className="mx-auto mt-5 max-w-xl text-base text-slate-400 sm:text-lg">
-            Deep dives into how I helped Shopify brands solve real problems
-            and achieve measurable business results.
+            Deep dives into how I helped Shopify brands solve real problems and
+            achieve measurable business results.
           </p>
         </motion.div>
 
@@ -79,7 +85,7 @@ export default function CaseStudies() {
               key={study.title}
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-80px' }}
+              viewport={{ once: true, margin: "-80px" }}
               transition={{ duration: 0.6, delay: i * 0.1 }}
               className="group overflow-hidden rounded-2xl border border-white/5 bg-white/2 transition-all duration-500 hover:border-white/10 hover:shadow-xl hover:shadow-purple-500/5"
             >
@@ -108,16 +114,24 @@ export default function CaseStudies() {
                     <div>
                       <div className="flex items-center gap-2 mb-1.5">
                         <div className="h-1.5 w-1.5 rounded-full bg-red-400" />
-                        <span className="text-xs font-semibold uppercase tracking-wider text-red-400/80">Problem</span>
+                        <span className="text-xs font-semibold uppercase tracking-wider text-red-400/80">
+                          Problem
+                        </span>
                       </div>
-                      <p className="text-sm leading-relaxed text-slate-400">{study.problem}</p>
+                      <p className="text-sm leading-relaxed text-slate-400">
+                        {study.problem}
+                      </p>
                     </div>
                     <div>
                       <div className="flex items-center gap-2 mb-1.5">
                         <div className="h-1.5 w-1.5 rounded-full bg-green-400" />
-                        <span className="text-xs font-semibold uppercase tracking-wider text-green-400/80">Solution</span>
+                        <span className="text-xs font-semibold uppercase tracking-wider text-green-400/80">
+                          Solution
+                        </span>
                       </div>
-                      <p className="text-sm leading-relaxed text-slate-400">{study.solution}</p>
+                      <p className="text-sm leading-relaxed text-slate-400">
+                        {study.solution}
+                      </p>
                     </div>
                   </div>
 
@@ -131,7 +145,9 @@ export default function CaseStudies() {
                         <div className="font-display text-lg font-bold gradient-text sm:text-xl">
                           {result.metric}
                         </div>
-                        <div className="mt-0.5 text-xs text-slate-500">{result.label}</div>
+                        <div className="mt-0.5 text-xs text-slate-500">
+                          {result.label}
+                        </div>
                       </div>
                     ))}
                   </div>
