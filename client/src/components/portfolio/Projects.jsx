@@ -26,7 +26,7 @@ const projects = [
   },
   {
     title: "Custom Shopify Advertorial Landing Page",
-    category: "Custom Liquid Development",
+    category: "Custom Liquid Landing Page",
     description:
       "Designed and developed a long-form, conversion-focused Shopify advertorial page using custom Liquid, HTML, CSS, and JavaScript. Featuring engaging storytelling sections, custom layouts, product highlights, responsive design, and strategically placed call-to-action elements to create a seamless shopping journey.",
     tech: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS"],
