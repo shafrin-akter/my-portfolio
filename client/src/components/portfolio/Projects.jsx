@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import img68 from "../../assets/68.webp";
 import eilorImg from "../../assets/eilor.png";
+import liearyImg from "../../assets/liveary.jpg";
 const projects = [
   {
     title: "Figma to Shopify – Skincare Store",
@@ -24,15 +25,14 @@ const projects = [
     caseStudy: true,
   },
   {
-    title: "Jewelry E-Commerce",
-    category: "Shopify Theme",
+    title: "Custom Shopify Advertorial Landing Page",
+    category: "Custom Liquid Development",
     description:
-      "Custom Shopify theme for a handcrafted jewelry brand with 360° product views, size guides, and a gift registry feature.",
-    tech: ["Shopify", "Liquid", "Tailwind CSS", "Alpine.js"],
-    image:
-      "https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?w=800&h=450&fit=crop",
-    liveUrl: "#",
-    caseStudy: false,
+      "Designed and developed a long-form, conversion-focused Shopify advertorial page using custom Liquid, HTML, CSS, and JavaScript. Featuring engaging storytelling sections, custom layouts, product highlights, responsive design, and strategically placed call-to-action elements to create a seamless shopping journey.",
+    tech: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS"],
+    image: liearyImg,
+    liveUrl: "https://tryliveary.com/pages/7-reasons-morning-ritual",
+    caseStudy: true,
   },
   {
     title: "Fitness Equipment Store",
