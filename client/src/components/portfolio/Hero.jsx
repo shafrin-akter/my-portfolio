@@ -105,9 +105,9 @@ export default function Hero() {
           className="mx-auto mt-16 grid max-w-3xl grid-cols-2 gap-3 sm:mt-24 sm:grid-cols-4 sm:gap-6"
         >
           {[
-            { number: "20+", label: "Shopify Projects" },
-            { number: "15+", label: "Happy Clients" },
-            { number: "2+", label: "Years Experience" },
+            { number: "50+", label: "Shopify Projects" },
+            { number: "30+", label: "Happy Clients" },
+            { number: "3+", label: "Years Experience" },
             { number: "100%", label: "Satisfaction Rate" },
           ].map((stat) => (
             <div
