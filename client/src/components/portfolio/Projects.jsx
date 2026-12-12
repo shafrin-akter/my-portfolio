@@ -1,5 +1,6 @@
 import { motion } from "framer-motion";
-
+import img68 from "../../assets/68.webp";
+import eilorImg from "../../assets/eilor.png";
 const projects = [
   {
     title: "Figma to Shopify – Skincare Store",
@@ -7,20 +8,19 @@ const projects = [
     description:
       "Transformed a Figma design into a fully responsive, single-product Shopify storefront for a premium skincare brand. Focused on pixel-perfect design implementation, custom Liquid development, engaging product presentation, and a seamless shopping experience across all devices.",
     tech: ["Shopify", "Liquid", "JavaScript", "CSS", "Figma"],
-    image:
-      "https://cdn.shopify.com/s/files/1/0788/9646/4128/files/Untitled_design_-_2026-04-24T193134.032.png?v=1777037510",
+    image: eilorImg,
     liveUrl: "https://eliorbeauty.com/",
     caseStudy: true,
   },
+
   {
-    title: "Health & Wellness Store",
-    category: "Page Builder",
+    title: "Custom Fashion Shopify Store",
+    category: "Custom Shopify Development",
     description:
-      "High-converting Shopify store built with GemPages featuring custom product bundles, subscription options, and a loyalty rewards landing page.",
-    tech: ["Shopify", "GemPages", "Liquid", "JavaScript"],
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=450&fit=crop",
-    liveUrl: "#",
+      "A fully custom-designed and developed Shopify storefront for a premium women's fashion brand. Built with a focus on elegant design, seamless shopping experiences, and responsive layouts. Featuring custom collection pages, dynamic product displays, intuitive navigation, and a tailored shopping experience that reflects the brand's identity.",
+    tech: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS"],
+    image: img68,
+    liveUrl: "https://demurecloset.com",
     caseStudy: true,
   },
   {

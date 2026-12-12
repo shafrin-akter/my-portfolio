@@ -1,10 +1,11 @@
 import { motion } from "framer-motion";
-
+import eilorImg from "../../assets/eilor.png";
+import img68 from "../../assets/68.webp";
 const caseStudies = [
   {
     title: "ELIOR – Premium Skincare Store",
     category: "Figma to Shopify",
-    image: "./src/assets/eilor.png",
+    image: eilorImg,
     problem:
       "The brand needed to transform its Figma design into a polished, fully functional Shopify storefront that effectively showcases its hero skincare product while delivering a seamless shopping experience across all devices.",
     solution:
@@ -18,21 +19,25 @@ const caseStudies = [
   },
 
   {
-    title: "Health & Wellness Store",
-    category: "Page Builder Customization",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=400&fit=crop",
+    title: "Custom Fashion Shopify Store",
+    category: "Custom Shopify Development",
+    image: img68,
+
     problem:
-      "An e-commerce brand needed high-converting landing pages for seasonal campaigns but their team lacked the technical skills to build custom layouts.",
+      "The brand needed a unique Shopify storefront that could reflect its premium fashion identity while providing an elegant, intuitive, and seamless shopping experience across all devices.",
+
     solution:
-      "Designed and built 12+ custom GemPages templates with product bundles, countdown timers, trust badges, and A/B testing capability for ongoing optimization.",
+      "Designed and developed a fully custom Shopify storefront with tailored Liquid sections, custom layouts, responsive design, collection-based navigation, and engaging product displays. Focused on creating a consistent brand experience while ensuring smooth functionality across desktop and mobile.",
+
     results: [
-      { metric: "2x", label: "Conversion Rate" },
-      { metric: "45%", label: "Higher AOV" },
-      { metric: "12+", label: "Landing Pages Built" },
+      { metric: "100%", label: "Custom Storefront Development" },
+      { metric: "Responsive", label: "Mobile & Desktop Experience" },
+      { metric: "Custom", label: "Tailored Theme & Sections" },
     ],
-    tech: ["Shopify", "GemPages", "Liquid", "JavaScript"],
+
+    tech: ["Shopify", "Liquid", "JavaScript", "HTML", "CSS"],
   },
+
   {
     title: "Gourmet Food Marketplace",
     category: "Full Store Build",
