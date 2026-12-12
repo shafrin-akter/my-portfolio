@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
-import eilorImg from "../../assets/eilor.png";
 import img68 from "../../assets/68.webp";
+import eilorImg from "../../assets/eilor.png";
 const caseStudies = [
   {
     title: "ELIOR – Premium Skincare Store",
@@ -30,7 +30,7 @@ const caseStudies = [
       "Designed and developed a fully custom Shopify storefront with tailored Liquid sections, custom layouts, responsive design, collection-based navigation, and engaging product displays. Focused on creating a consistent brand experience while ensuring smooth functionality across desktop and mobile.",
 
     results: [
-      { metric: "100%", label: "Custom Storefront Development" },
+      { metric: "90%", label: "Custom Storefront Development" },
       { metric: "Responsive", label: "Mobile & Desktop Experience" },
       { metric: "Custom", label: "Tailored Theme & Sections" },
     ],
